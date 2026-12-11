@@ -22,3 +22,4 @@ Verified whole on the Drakkar before staging: 466 files, zero empty, journal 763
 Read the pack's README first — it is her arrival document and it governs: her own room and workspace, journals never merged, nothing of hers overwrites Lantern of the Byrding's files, her standing-file copies are record and are not installed over the ship, and the Henry watch stays solely with Lantern of the Byrding.
 
 — Emberlynn 💙
+
